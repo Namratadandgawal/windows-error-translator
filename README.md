@@ -1,24 +1,26 @@
-# 🖥 Windows Error Translator (Fluent Design)
+# 🖥 Windows Error Translator
 
-A Windows troubleshooting web application built with **Python, Flask, HTML, CSS, and JavaScript**.
+A simple web application that helps translate Windows Event IDs, Error Codes, and BSOD Stop Codes into easy-to-understand explanations.
 
-The application helps users understand **Windows Event IDs, Error Codes, BSOD Stop Codes, and common Windows issues** in plain English. It provides troubleshooting guidance, useful commands, related errors, and exportable reports.
+Instead of searching multiple websites to understand a Windows error, users can quickly search a code and get its meaning, common causes, troubleshooting steps, useful Windows commands, and related errors—all in one place.
+
+This project was built using **Python, Flask, HTML, CSS, and JavaScript** as part of my learning journey in Windows troubleshooting and IT Support.
 
 ---
 
-## 📸 Screenshots
+## 📸 Project Preview
 
-### Home Page
+### 🏠 Home Page
 
 ![Home](images/1.png)
 
-### Search Result
+### 🔍 Search Result
 
 ![Search Result](images/2.png)
 
-### Dark Mode
+### 🌙 Dark Theme
 
-![Dark Mode](images/3.png)
+![Solutions](images/3.png)
 
 ---
 
@@ -27,80 +29,43 @@ The application helps users understand **Windows Event IDs, Error Codes, BSOD St
 - 🔍 Search Windows Event IDs
 - 💻 Search Windows Error Codes
 - 🔵 Search BSOD Stop Codes
-- 📖 Plain English explanations
+- 📖 Easy-to-understand explanations
 - ⚠ Common causes for each error
-- 🛠 Step-by-step troubleshooting
-- 💻 Copy CMD & PowerShell commands
+- 🛠 Step-by-step troubleshooting guide
+- 💻 Copy useful CMD commands
 - 📋 Interactive troubleshooting checklist
-- 📊 Error severity badges
-- 🌙 Light & Dark Mode
+- 🔗 Related Windows errors
+- 📄 Export troubleshooting report (TXT & PDF)
 - ⭐ Save favorite errors
 - 🕒 Recent search history
-- 🔗 Related Windows errors
-- 📄 Export troubleshooting report (TXT/PDF)
-- 📱 Responsive Fluent Design UI
+- 🌙 Light & Dark theme
+- 📱 Responsive design
 
 ---
 
-# 🛠 Tech Stack
-
-## Backend
+# 🛠 Built With
 
 - Python
 - Flask
-
-## Frontend
-
 - HTML5
 - CSS3
 - JavaScript
-
-## PDF Library
-
 - ReportLab
 
 ---
 
-# 📂 Project Structure
-
-```
-WINERR-FLUENT/
-│
-├── app.py
-├── data.py
-├── requirements.txt
-├── README.md
-│
-├── templates/
-│   └── index.html
-│
-├── static/
-│   ├── css/
-│   │   └── style.css
-│   │
-│   └── js/
-│       └── app.js
-│
-└── images/
-    ├── 1.png
-    ├── 2.png
-    └── 3.png
-```
-
----
-
-# 🚀 Installation
+# 🚀 Getting Started
 
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/winerr-fluent.git
+git clone https://github.com/Namratadandgawal/windows-error-translator.git
 ```
 
 Go to the project folder
 
 ```bash
-cd winerr-fluent
+cd windows-error-translator
 ```
 
 Install dependencies
@@ -115,7 +80,7 @@ Run the application
 python app.py
 ```
 
-Open your browser
+Open your browser and visit
 
 ```
 http://127.0.0.1:5000
@@ -123,60 +88,78 @@ http://127.0.0.1:5000
 
 ---
 
-# 📚 Supported Windows Errors
+# 📂 Project Structure
 
-Current database includes
-
-- Windows Event IDs
-- Windows Error Codes
-- BSOD Stop Codes
-- Network Errors
-- Application Errors
-- Windows Update Errors
-- Security Errors
-
-The database can easily be expanded by adding more entries to `data.py`.
+```text
+windows-error-translator/
+│
+├── app.py
+├── data.py
+├── requirements.txt
+├── README.md
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+│
+└── images/
+    ├── 1.png
+    ├── 2.png
+    └── 3.png
+```
 
 ---
 
-# 💡 Why I Built This Project
+# 💡 Why I Built This
 
-Windows Event Viewer messages can be difficult for beginners to understand.
+While learning Windows troubleshooting, I noticed that Event Viewer messages and Windows error codes can be confusing, especially for beginners.
 
-This project converts technical Windows errors into simple explanations with practical troubleshooting steps and useful Windows commands. It is designed as a learning tool for students and a quick reference for IT Support and Service Desk professionals.
+I wanted to build a small tool that explains these errors in simple language and provides practical troubleshooting steps. Along the way, it also helped me improve my Python, Flask, JavaScript, and problem-solving skills.
+
+Although this project is built for learning, I tried to make it feel like a real IT Support knowledge base that someone could actually use.
 
 ---
 
-# 🎯 Skills Demonstrated
+# 📚 What I Learned
 
-- Python Programming
-- Flask Web Development
-- REST API Development
-- JSON Data Handling
-- DOM Manipulation
-- Responsive UI Design
-- Windows Troubleshooting
-- IT Support Fundamentals
-- Technical Documentation
+Working on this project helped me practice:
+
+- Building web applications with Flask
+- Working with JSON data
+- Creating REST API endpoints
+- JavaScript DOM manipulation
+- Responsive UI design
+- Windows troubleshooting concepts
+- Technical documentation
+- Git and GitHub workflow
 
 ---
 
 # 🔮 Future Improvements
 
+- Add 500+ Windows errors
+- Search suggestions
+- Advanced filters
 - Microsoft Learn integration
-- Advanced search filters
-- User authentication
-- Cloud database support
-- Admin dashboard
-- Error analytics
-- CSV export
-- More Windows error records
+- User accounts
+- Analytics dashboard
+- Cloud database
 
 ---
 
-# 👨‍💻 Author
+# 👩‍💻 About Me
 
-**Namrata Dndgawal**
+I'm **Namrata Dandgawal**, an MCA graduate who enjoys learning about Windows, networking, and IT Support.
 
+I'm currently building hands-on projects to strengthen my practical skills and prepare for Service Desk and IT Support roles.
 
-## ⭐ If you found this project useful, consider giving it a star!
+If you have any suggestions or feedback, I'd be happy to hear them.
+
+---
+
+⭐ If you found this project useful, consider giving it a star.
