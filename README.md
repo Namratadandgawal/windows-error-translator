@@ -20,7 +20,7 @@ This project was built using **Python, Flask, HTML, CSS, and JavaScript** as par
 
 ### 🌙 Dark Theme
 
-![Solutions](images/3.png)
+![Solutions](images/3.png) 
 
 ---
 
