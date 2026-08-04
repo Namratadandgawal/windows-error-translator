@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Windows Error Translator</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-theme="light">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="app-icon">🪟</span>
+      <span class="app-title">Windows Error Translator</span>
+    </div>
+    <div class="topbar-right">
+      <button id="themeToggle" class="icon-btn" title="Toggle light/dark mode">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar: category filters -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-label">Categories</div>
+      <button class="nav-item active" data-category="">
+        <span class="dot" style="background:#605E5C"></span> All Errors
+      </button>
+      {% for cat in categories %}
+      <button class="nav-item" data-category="{{ cat }}">
+        <span class="dot" data-dot="{{ cat }}"></span> {{ cat }}
+      </button>
+      {% endfor %}
+
+      <div class="sidebar-label" style="margin-top:20px;">Your Lists</div>
+      <button class="nav-item" data-panel="history">🕒 Recently Viewed</button>
+      <button class="nav-item" data-panel="favorites">⭐ Favorites</button>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main">
+
+      <!-- Dashboard cards -->
+      <section class="cards" id="cards">
+        <div class="card fade-in">
+          <div class="card-value" id="statTotal">--</div>
+          <div class="card-label">Errors indexed</div>
+        </div>
+        <div class="card fade-in">
+          <div class="card-value" id="statCategories">--</div>
+          <div class="card-label">Categories covered</div>
+        </div>
+        <div class="card fade-in">
+          <div class="card-value" id="statFavorites">0</div>
+          <div class="card-label">Saved favorites</div>
+        </div>
+      </section>
+
+      <!-- Search -->
+      <section class="search-section">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="searchInput" type="text" placeholder="Search Event ID or error code, e.g. 41, 0x0000007B, 4625..." autocomplete="off">
+        </div>
+        <div id="instantResults" class="instant-results hidden"></div>
+      </section>
+
+      <!-- Data table -->
+      <section class="table-section">
+        <div class="table-header">
+          <h2 id="tableTitle">All Errors</h2>
+          <span id="resultCount" class="muted"></span>
+        </div>
+        <table class="error-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Title</th>
+              <th>Category</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <!-- Detail panel (slide-in) -->
+  <div id="overlay" class="overlay hidden"></div>
+  <aside id="detailPanel" class="detail-panel">
+    <div class="detail-header">
+      <button id="closeDetail" class="icon-btn">✕</button>
+      <button id="favBtn" class="icon-btn" title="Save favorite">☆</button>
+    </div>
+    <div id="detailContent" class="detail-content">
+      <!-- filled by JS -->
+    </div>
+  </aside>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
