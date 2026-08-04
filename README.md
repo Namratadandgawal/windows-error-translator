@@ -18,7 +18,7 @@ This project was built using **Python, Flask, HTML, CSS, and JavaScript** as par
 
 ![Search Result](images/2.png)
 
-### 🌙 Dark Theme
+### 💡 Solutions
 
 ![Solutions](images/3.png) 
 
